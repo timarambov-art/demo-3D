@@ -1,358 +1,205 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#F4FAF6">
-  <title>СвежоКлин — клининг в Екатеринбурге, оплата после уборки</title>
-  <meta name="description" content="Уборка квартир, офисов и после ремонта в Екатеринбурге. Точную цену называем до выезда, платите после приёмки. Демо-сайт.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#26362c">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Круглогодичный а-фрейм на четверых в Артыбаше с сетчатым полом-гамаком и чугунной печью. Фото дома, адрес и связь с хозяином.">
+  <title>Дом в саду · а-фрейм в Артыбаше</title>
+  <link rel="icon" href="assets/brand-mark.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="motion.css">
+  <script defer src="copy-motion.js"></script>
+  <script defer src="app.js"></script>
 </head>
 <body>
-  <a class="skip" href="#services">К услугам</a>
+  <div class="page">
+    <header class="masthead content">
+      <div class="wordmark">
+        <img class="wordmark__mark" src="assets/brand-mark.png" alt="" width="40" height="40">
+        <span>Дом в саду</span>
+      </div>
+      <span class="masthead__note">Демо сайта</span>
+    </header>
 
-  <header class="header" id="top">
-    <div class="wrap header__in">
-      <a class="logo" href="#hero" aria-label="СвежоКлин"><span class="logo__mark" aria-hidden="true"></span>СвежоКлин</a>
-      <nav class="nav" aria-label="Основная навигация">
-        <a href="#services">Услуги</a>
-        <a href="#process">Как работаем</a>
-        <a href="#pricing">Цены</a>
-        <a href="#reviews">Отзывы</a>
-      </nav>
-      <a class="header__phone" href="tel:+79000000000">+7 900 000-00-00</a>
-      <a class="btn btn--primary btn--sm" href="#contact" data-animate="button">Рассчитать уборку</a>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero" id="hero" data-animate="hero">
-      <div class="hero__bg" aria-hidden="true"><span class="blob blob--1"></span><span class="blob blob--2"></span></div>
-      <div class="wrap hero__grid">
+    <main>
+      <section class="hero content" id="hero" aria-labelledby="hero-title">
+        <figure class="hero__media">
+          <img src="assets/owner/hammock.webp" alt="Сетчатый пол-гамак у окна в а-фрейме «Дом в саду»" width="960" height="1280" fetchpriority="high">
+        </figure>
         <div class="hero__copy">
-          <p class="eyebrow" data-animate="fade-up"><span class="eyebrow__dot"></span>Работаем по договору · Оплата после уборки</p>
-          <h1 class="hero__title" data-animate="split-text">Чистая квартира к вечеру. Платите, когда всё готово</h1>
-          <p class="hero__lead" data-animate="fade-up">Уборка квартир, офисов и после ремонта в Екатеринбурге. Назовём точную цену до выезда, приедем в удобное время и сдадим работу при вас.</p>
-          <div class="hero__cta" data-animate="fade-up">
-            <a class="btn btn--primary btn--lg" href="#contact" data-animate="button">Рассчитать уборку</a>
-            <a class="btn btn--ghost btn--lg" href="#pricing" data-animate="button">Смотреть цены</a>
-          </div>
-          <ul class="hero__trust" data-animate="fade-up">
-            <li><strong>0 ₽</strong><span>предоплата</span></li>
-            <li><strong>24 ч</strong><span>бесплатная доуборка</span></li>
-            <li><strong>10 мин</strong><span>расчёт по телефону</span></li>
-          </ul>
+          <p class="location">Артыбаш, Солнечный переулок, 3</p>
+          <h1 id="hero-title">
+            <span>А-фрейм</span>
+            <span>с гамаком</span>
+            <span>в Артыбаше</span>
+          </h1>
+          <p class="lede">Круглогодичный дом для четверых. Внутри есть сетчатый пол-гамак и чугунная печь.</p>
+          <button class="action" type="button" data-booking-open>
+            Уточнить даты <span aria-hidden="true">↗</span>
+          </button>
         </div>
-        <div class="hero__visual" aria-hidden="true" data-animate="parallax">
-          <div class="arch">
-            <span class="arch__sheen"></span>
-            <span class="bubble bubble--1"></span><span class="bubble bubble--2"></span><span class="bubble bubble--3"></span><span class="bubble bubble--4"></span>
-            <span class="spark spark--1"></span><span class="spark spark--2"></span>
-          </div>
-          <div class="chip chip--a" data-animate="float"><span class="chip__ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><strong>Оплата после</strong><small>платите, когда приняли работу</small></span></div>
-          <div class="chip chip--b" data-animate="float"><span class="chip__rate">10м</span><span><strong>Расчёт за 10 минут</strong><small>цену назовём по телефону</small></span></div>
+      </section>
+
+      <section class="section content" id="photos" aria-labelledby="photos-title">
+        <h2 id="photos-title">Дом снаружи и внутри</h2>
+        <div class="gallery">
+          <figure class="gallery__exterior">
+            <a class="photo" href="assets/owner/facade-railing.webp" data-photo-open>
+              <img src="assets/owner/facade-railing.webp" alt="Фасад а-фрейма с лестницей и перилами на террасе" width="960" height="1280" loading="lazy" decoding="async">
+              <span class="photo__expand" aria-hidden="true">⤢</span>
+            </a>
+            <figcaption>А-фрейм снаружи</figcaption>
+          </figure>
+          <figure>
+            <a class="photo" href="assets/owner/stove.webp" data-photo-open>
+              <img src="assets/owner/stove.webp" alt="Чугунная печь у окна" width="960" height="1280" loading="lazy" decoding="async">
+              <span class="photo__expand" aria-hidden="true">⤢</span>
+            </a>
+            <figcaption>Чугунная печь у окна</figcaption>
+          </figure>
+          <figure class="gallery__offset">
+            <a class="photo" href="assets/owner/kitchen.webp" data-photo-open>
+              <img src="assets/owner/kitchen.webp" alt="Кухня а-фрейма рядом с лестницей на антресоль" width="960" height="1280" loading="lazy" decoding="async">
+              <span class="photo__expand" aria-hidden="true">⤢</span>
+            </a>
+          </figure>
+          <figure>
+            <a class="photo" href="assets/owner/sofa.webp" data-photo-open>
+              <img src="assets/owner/sofa.webp" alt="Диван под сетчатым полом-гамаком" width="960" height="1280" loading="lazy" decoding="async">
+              <span class="photo__expand" aria-hidden="true">⤢</span>
+            </a>
+            <figcaption>Двуспальный диван внизу</figcaption>
+          </figure>
+          <figure class="gallery__offset">
+            <a class="photo" href="assets/owner/loft.webp" data-photo-open>
+              <img src="assets/owner/loft.webp" alt="Двуспальное место у треугольного окна" width="960" height="1280" loading="lazy" decoding="async">
+              <span class="photo__expand" aria-hidden="true">⤢</span>
+            </a>
+            <figcaption>Двуспальное место на антресоли</figcaption>
+          </figure>
+          <figure>
+            <a class="photo" href="assets/owner/terrace-view.webp" data-photo-open>
+              <img src="assets/owner/terrace-view.webp" alt="Вид на террасу и деревья из окна а-фрейма" width="800" height="1067" loading="lazy" decoding="async">
+              <span class="photo__expand" aria-hidden="true">⤢</span>
+            </a>
+            <figcaption>Вид из окна</figcaption>
+          </figure>
+          <figure class="gallery__offset">
+            <a class="photo" href="assets/owner/hot-tub.webp" data-photo-open>
+              <img src="assets/owner/hot-tub.webp" alt="Чан с паром на улице" width="736" height="1106" loading="lazy" decoding="async">
+              <span class="photo__expand" aria-hidden="true">⤢</span>
+            </a>
+            <figcaption>Чан у а-фрейма</figcaption>
+          </figure>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="about" id="about">
-      <div class="wrap about__grid">
-        <h2 class="about__title" data-animate="split-text">Уборка без сюрпризов по цене и времени</h2>
-        <div>
-          <p class="about__text" data-animate="fade-up">Называем точную цену до выезда, приезжаем в удобное время и сдаём работу при вас. Платите только после приёмки — это демо-пример того, как может выглядеть ваш сайт.</p>
-          <div class="stats">
-          <div class="stat" data-animate="stat"><strong>5</strong><span>видов уборки</span></div>
-          <div class="stat" data-animate="stat"><strong>0 ₽</strong><span>предоплата</span></div>
-          <div class="stat" data-animate="stat"><strong>24 ч</strong><span>на бесплатную доуборку</span></div>
-          </div>
+      <section class="summer content" id="summer-house" aria-labelledby="summer-title">
+        <div class="summer__note">
+          <h2 id="summer-title">Летний дом</h2>
+          <p>Домик на троих стоит в тихом месте на возвышенности. До Телецкого озера можно дойти пешком, до пляжа — 15 минут.</p>
         </div>
-      </div>
-    </section>
-
-    <div class="scrolly" id="scrolly">
-      <div class="wrap scrolly__grid">
-        <div class="scrolly__content">
-
-          <section class="block" id="services" data-step-target="services">
-            <header class="block__head" data-animate="fade-up">
-              <p class="kicker">Услуги</p>
-              <h2 class="block__title">Пять видов уборки — одна бригада на связи</h2>
-              <p class="block__lead">Выберите, что нужно. Остальное уточним по телефону за пару минут.</p>
-            </header>
-            <div class="svc-grid">
-          <article class="card svc svc--wide" data-animate="card">
-            <div class="svc__top"><span class="svc__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span class="tag">Квартиры</span></div>
-            <h3 class="card__title">Уборка квартир</h3>
-            <p class="card__text">Генеральная и поддерживающая: кухня, санузлы, полы, пыль, зеркала. Приезжаем со своей химией и техникой.</p>
-            <a class="link-arrow" href="#contact" data-animate="link">Оставить заявку <span aria-hidden="true">&rarr;</span></a>
-          </article>
-          <article class="card svc" data-animate="card">
-            <div class="svc__top"><span class="svc__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg></span><span class="tag">Офисы</span></div>
-            <h3 class="card__title">Уборка офисов</h3>
-            <p class="card__text">Разовая и по графику, днём или после закрытия. Рабочие столы не трогаем без вашего разрешения.</p>
-            <a class="link-arrow" href="#contact" data-animate="link">Рассчитать <span aria-hidden="true">&rarr;</span></a>
-          </article>
-          <article class="card svc" data-animate="card">
-            <div class="svc__top"><span class="svc__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4l6 6-9 9H5v-6z"/><path d="M12 6l6 6"/></svg></span><span class="tag">После ремонта</span></div>
-            <h3 class="card__title">Уборка после ремонта</h3>
-            <p class="card__text">Вывозим строительную пыль, счищаем следы краски, клея и шпаклёвки. После нас можно заносить мебель.</p>
-            <a class="link-arrow" href="#contact" data-animate="link">Узнать цену <span aria-hidden="true">&rarr;</span></a>
-          </article>
-          <article class="card svc" data-animate="card">
-            <div class="svc__top"><span class="svc__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/></svg></span><span class="tag">Химчистка</span></div>
-            <h3 class="card__title">Химчистка мебели и ковров</h3>
-            <p class="card__text">Убираем пятна, запахи и въевшуюся грязь с диванов, матрасов и ковров. Сохнет за несколько часов.</p>
-            <a class="link-arrow" href="#contact" data-animate="link">Записаться <span aria-hidden="true">&rarr;</span></a>
-          </article>
-          <article class="card svc" data-animate="card">
-            <div class="svc__top"><span class="svc__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg></span><span class="tag">Окна</span></div>
-            <h3 class="card__title">Мытьё окон</h3>
-            <p class="card__text">Стёкла, рамы, откосы и подоконники — без разводов. Работаем и на балконах, и на панорамных окнах.</p>
-            <a class="link-arrow" href="#contact" data-animate="link">Оставить заявку <span aria-hidden="true">&rarr;</span></a>
-          </article>
-            </div>
+        <a class="photo summer__cover" href="assets/owner/summer-facade.webp" data-photo-open>
+          <img src="assets/owner/summer-facade.webp" alt="Фасад летнего дома с верандой и выходом в сад" width="900" height="1200" loading="lazy" decoding="async">
+          <span class="photo__expand" aria-hidden="true">⤢</span>
+        </a>
+        <div class="summer__photos">
+          <a class="photo" href="assets/owner/summer-veranda.webp" data-photo-open>
+            <img src="assets/owner/summer-veranda.webp" alt="Открытая веранда летнего дома" width="720" height="960" loading="lazy" decoding="async">
+          </a>
+          <a class="photo" href="assets/owner/summer-projector.webp" data-photo-open>
+            <img src="assets/owner/summer-projector.webp" alt="Экран кинопроектора в летнем доме" width="798" height="1000" loading="lazy" decoding="async">
+          </a>
+          <a class="photo" href="assets/owner/summer-beds.webp" data-photo-open>
+            <img src="assets/owner/summer-beds.webp" alt="Две кровати в летнем доме" width="720" height="960" loading="lazy" decoding="async">
+          </a>
+          <a class="photo" href="assets/owner/summer-bedside.webp" data-photo-open>
+            <img src="assets/owner/summer-bedside.webp" alt="Лампа у кровати в летнем доме" width="720" height="960" loading="lazy" decoding="async">
+          </a>
+          <a class="photo" href="assets/owner/summer-window.webp" data-photo-open>
+            <img src="assets/owner/summer-window.webp" alt="Окно спальни летнего дома" width="720" height="960" loading="lazy" decoding="async">
+          </a>
+          <a class="photo" href="assets/owner/summer-bathroom.webp" data-photo-open>
+            <img src="assets/owner/summer-bathroom.webp" alt="Санузел летнего дома" width="720" height="960" loading="lazy" decoding="async">
+          </a>
+        </div>
+        <div class="summer__details">
+          <section>
+            <h3>Спальня, санузел и веранда</h3>
+            <p>В спальне двуспальная и односпальная кровати. Санузел внутри дома, кухня на открытой веранде.</p>
           </section>
-
-          <section class="block" id="process" data-step-target="process">
-            <header class="block__head" data-animate="fade-up">
-              <p class="kicker">Как работаем</p>
-              <h2 class="block__title">Четыре шага от заявки до чистоты</h2>
-              <p class="block__lead">Прозрачно на каждом этапе: вы знаете цену и время заранее.</p>
-            </header>
-            <ol class="steps">
-          <li class="step" data-animate="step">
-            <span class="step__num">01</span>
-            <div><h3 class="card__title">Заявка</h3><p class="card__text">Оставляете имя, телефон и тип уборки. Это занимает минуту.</p></div>
-          </li>
-          <li class="step" data-animate="step">
-            <span class="step__num">02</span>
-            <div><h3 class="card__title">Расчёт</h3><p class="card__text">Перезваниваем, уточняем площадь и задачи, называем итоговую цену. Она не изменится.</p></div>
-          </li>
-          <li class="step" data-animate="step">
-            <span class="step__num">03</span>
-            <div><h3 class="card__title">Уборка</h3><p class="card__text">Бригада приезжает в назначенное время со своей химией и техникой. Вы занимаетесь своими делами.</p></div>
-          </li>
-          <li class="step" data-animate="step">
-            <span class="step__num">04</span>
-            <div><h3 class="card__title">Оплата после</h3><p class="card__text">Принимаете работу, проверяете, и только потом платите. Наличными или переводом.</p></div>
-          </li>
-            </ol>
-          </section>
-
-          <section class="block" id="pricing" data-step-target="pricing">
-            <header class="block__head" data-animate="fade-up">
-              <p class="kicker">Цены</p>
-              <h2 class="block__title">Сколько это стоит: ориентиры</h2>
-              <p class="block__lead">Демо-цифры, указаны как ориентир. Итог зависит от площади и степени загрязнения.</p>
-            </header>
-            <div class="plans">
-          <article class="plan" data-animate="card">
-            
-            <h3 class="plan__name">Квартира</h3>
-            <p class="plan__desc">Поддерживающая уборка однокомнатной квартиры. Кухня, санузел, полы, пыль.</p>
-            <p class="plan__price"><span class="plan__from">от</span> <strong>3 500 ₽</strong> <span class="plan__unit"></span></p>
-            <ul class="plan__list">
-              <li>Кухня и санузлы</li>
-              <li>Полы, пыль, зеркала</li>
-              <li>Своя химия и техника</li>
-              <li>Оплата после уборки</li>
+          <section>
+            <h3>Удобства</h3>
+            <ul>
+              <li>Холодильник, микроволновка и кухонные принадлежности</li>
+              <li>Горячая и холодная вода, принадлежности для душа и обогреватель</li>
+              <li>Телевизор, кинопроектор и настольные игры</li>
+              <li>Мангал и парковка</li>
             </ul>
-            <a class="btn btn--ghost btn--block" href="#contact" data-animate="button">Выбрать</a>
-          </article>
-          <article class="plan plan--featured" data-animate="card">
-            <span class="plan__badge">Со скидкой по графику</span>
-            <h3 class="plan__name">Офис</h3>
-            <p class="plan__desc">Разовая уборка небольшого офиса. По графику — со скидкой.</p>
-            <p class="plan__price"><span class="plan__from">от</span> <strong>4 000 ₽</strong> <span class="plan__unit"></span></p>
-            <ul class="plan__list">
-              <li>Днём или после закрытия</li>
-              <li>По графику — дешевле</li>
-              <li>Рабочие места не трогаем</li>
-              <li>Оплата после приёмки</li>
-            </ul>
-            <a class="btn btn--primary btn--block" href="#contact" data-animate="button">Рассчитать</a>
-          </article>
-          <article class="plan" data-animate="card">
-            
-            <h3 class="plan__name">После ремонта</h3>
-            <p class="plan__desc">Удаляем строительную пыль и следы ремонта. Окна можно добавить в тот же выезд.</p>
-            <p class="plan__price"><span class="plan__from">от</span> <strong>180 ₽</strong> <span class="plan__unit">/ м²</span></p>
-            <ul class="plan__list">
-              <li>Строительная пыль</li>
-              <li>Следы краски и клея</li>
-              <li>Готово под заезд мебели</li>
-              <li>Окна — в тот же выезд</li>
-            </ul>
-            <a class="btn btn--ghost btn--block" href="#contact" data-animate="button">Выбрать</a>
-          </article>
-            </div>
-            <p class="fineprint">Демо-цифры как ориентир. Точную сумму называем после уточнения площади и типа уборки.</p>
           </section>
-
-          <section class="block" id="guarantees" data-step-target="guarantees">
-            <header class="block__head" data-animate="fade-up">
-              <p class="kicker">Гарантии</p>
-              <h2 class="block__title">Что мы обещаем</h2>
-              <p class="block__lead">Чтобы пускать в дом чужих людей было спокойно (демо-условия).</p>
-            </header>
-            <div class="guar-grid">
-          <article class="card guar" data-animate="card">
-            <span class="guar__mark" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-            <h3 class="card__title">Договор</h3>
-            <p class="card__text">Условия и цена закреплены на бумаге до начала работ.</p>
-          </article>
-          <article class="card guar" data-animate="card">
-            <span class="guar__mark" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-            <h3 class="card__title">Оплата после приёмки</h3>
-            <p class="card__text">Не понравилось — не платите, пока не исправим.</p>
-          </article>
-          <article class="card guar" data-animate="card">
-            <span class="guar__mark" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-            <h3 class="card__title">Доуборка бесплатно</h3>
-            <p class="card__text">Заметили недочёт в течение 24 часов — приедем и исправим.</p>
-          </article>
-            </div>
+          <section>
+            <h3>Что рядом</h3>
+            <p>Прокат катамаранов и пирс с экскурсиями по озеру. Поблизости есть зоопарк, смотровая площадка, родник и панорамный ресторан.</p>
           </section>
-
+          <section>
+            <h3>Условия размещения</h3>
+            <dl class="summer__times">
+              <div><dt>Заезд</dt><dd>с 14:00</dd></div>
+              <div><dt>Выезд</dt><dd>до 11:00</dd></div>
+            </dl>
+            <p>С животными не принимаем.</p>
+            <p>На участке также есть а-фрейм и дом хозяев.</p>
+          </section>
         </div>
+      </section>
 
-        <div class="scrolly__sticky" aria-live="polite">
-        <aside class="scrolly__panel is-active" data-step="services" aria-label="Услуги">
-          <span class="panel__kicker">Услуги</span>
-          <h3 class="panel__title">Пять услуг — один подрядчик</h3>
-          <p class="panel__text">Зачем: не тратить вечер на поиск «кого-нибудь, кто помоет».</p>
-          <ul class="panel__list">
-            <li>Почему мы: под каждую задачу свои средства и люди.</li>
-            <li>Как: выбираете услугу — цену называем до выезда.</li>
-            <li>Без предоплаты и навязанных допов.</li>
-          </ul>
-          <div class="panel__foot"><span class="panel__dot"></span>Панель меняется по мере скролла</div>
-        </aside>
-        <aside class="scrolly__panel" data-step="process" aria-label="Процесс">
-          <span class="panel__kicker">Процесс</span>
-          <h3 class="panel__title">Понятно, что и когда</h3>
-          <p class="panel__text">Зачем: заранее знать, что будет происходить и во сколько.</p>
-          <ul class="panel__list">
-            <li>Почему мы: цена фиксируется до начала.</li>
-            <li>Как: заявка → расчёт → уборка → оплата.</li>
-            <li>Никаких «оказалось больше» на месте.</li>
-          </ul>
-          <div class="panel__foot"><span class="panel__dot"></span>Панель меняется по мере скролла</div>
-        </aside>
-        <aside class="scrolly__panel" data-step="pricing" aria-label="Цены">
-          <span class="panel__kicker">Цены</span>
-          <h3 class="panel__title">Цена без звонка</h3>
-          <p class="panel__text">Зачем: понять порядок цифр, не звоня никому.</p>
-          <ul class="panel__list">
-            <li>Почему мы: честное «от» и от чего зависит итог.</li>
-            <li>Как: метраж и тип уборки — сумма за 10 минут.</li>
-            <li>Учитываем площадь, загрязнение, этаж.</li>
-          </ul>
-          <div class="panel__foot"><span class="panel__dot"></span>Панель меняется по мере скролла</div>
-        </aside>
-        <aside class="scrolly__panel" data-step="guarantees" aria-label="Гарантии">
-          <span class="panel__kicker">Гарантии</span>
-          <h3 class="panel__title">Спокойно впускать в дом</h3>
-          <p class="panel__text">Зачем: доверять чужим людям в квартире.</p>
-          <ul class="panel__list">
-            <li>Почему мы: договор и приёмка при вас.</li>
-            <li>Как: недочёт за 24 часа — вернёмся и исправим.</li>
-            <li>Бесплатная доуборка, бережно к вещам.</li>
-          </ul>
-          <div class="panel__foot"><span class="panel__dot"></span>Панель меняется по мере скролла</div>
-        </aside>
+      <section class="section contact content" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Адрес и связь</h2>
+        <address>Республика Алтай, село Артыбаш<br>Солнечный переулок, 3</address>
+        <div class="contact__actions">
+          <button class="action" type="button" data-booking-open>
+            Уточнить даты <span aria-hidden="true">↗</span>
+          </button>
+          <a class="contact__link" href="https://wa.me/79635395991">Написать в WhatsApp</a>
+          <button class="contact__pending" type="button" disabled>MAX · скоро</button>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
+  </div>
 
-    <section class="block block--reviews" id="reviews">
-      <div class="wrap">
-        <header class="block__head block__head--center" data-animate="fade-up">
-          <p class="kicker">Отзывы</p>
-          <h2 class="block__title">Что говорят клиенты</h2>
-        </header>
-        <p class="fineprint" style="text-align:center;margin:-6px auto 26px">Демонстрационные отзывы — пример оформления блока.</p>
-        <div class="reviews">
-        <figure class="review review--lead" data-animate="card">
-          <div class="stars" role="img" aria-label="Оценка 5 из 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <blockquote>Заказывали уборку после ремонта в двушке. Приехали вовремя, к вечеру пыли не осталось даже на плинтусах. Платили, когда сами всё осмотрели.</blockquote>
-          <figcaption><span class="avatar" aria-hidden="true">И</span><span><strong>Ирина</strong><small>Екатеринбург · пример</small></span></figcaption>
-        </figure>
-        <figure class="review" data-animate="card">
-          <div class="stars" role="img" aria-label="Оценка 5 из 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <blockquote>Уборка офиса по вечерам. Утром приходим — чисто, вещи на местах, никто ничего не двигал.</blockquote>
-          <figcaption><span class="avatar" aria-hidden="true">С</span><span><strong>Сергей</strong><small>офис-менеджер · пример</small></span></figcaption>
-        </figure>
-        <figure class="review" data-animate="card">
-          <div class="stars" role="img" aria-label="Оценка 5 из 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <blockquote>Почистили диван после кота. Запах ушёл, пятна тоже. Цену назвали по телефону, на месте она не изменилась.</blockquote>
-          <figcaption><span class="avatar" aria-hidden="true">А</span><span><strong>Анна</strong><small>Екатеринбург · пример</small></span></figcaption>
-        </figure>
-        </div>
+  <dialog class="booking" id="booking" aria-labelledby="booking-title" aria-describedby="booking-note">
+    <form>
+      <button class="close" type="button" aria-label="Закрыть запрос дат" data-booking-close autofocus>×</button>
+      <h2 id="booking-title">Уточнить даты</h2>
+      <p class="booking__note" id="booking-note">Тестовая форма. Запрос остаётся на этой странице.</p>
+      <div class="booking__dates">
+        <label for="arrival">Заезд</label>
+        <input id="arrival" name="arrival" type="date" required>
+        <label for="departure">Выезд</label>
+        <input id="departure" name="departure" type="date" required>
       </div>
-    </section>
+      <label class="booking__guests">Гостей в а-фрейме
+        <select name="guests" required>
+          <option value="1">1 гость</option>
+          <option value="2" selected>2 гостя</option>
+          <option value="3">3 гостя</option>
+          <option value="4">4 гостя</option>
+        </select>
+      </label>
+      <button class="action booking__submit" type="submit">Проверить запрос</button>
+      <p class="booking__status" role="status"></p>
+      <a class="contact__link" href="https://wa.me/79635395991" data-booking-contact hidden>Уточнить даты в WhatsApp</a>
+    </form>
+  </dialog>
 
-    <section class="contact" id="contact">
-      <div class="wrap contact__box" data-animate="fade-up">
-        <div class="contact__copy">
-          <p class="kicker kicker--light">Заявка</p>
-          <h2 class="contact__title">Узнайте цену за 10 минут</h2>
-          <p class="contact__text">Оставьте заявку, мы перезвоним в рабочее время и назовём точную сумму. Платить ничего не нужно.</p>
-          <ul class="contact__perks">
-            <li>Перезвоним в рабочее время</li>
-            <li>Назовём точную сумму</li>
-            <li>Платить ничего не нужно</li>
-          </ul>
-        </div>
-        <form class="form" action="#" method="post" novalidate>
-          <label class="field"><span>Как вас зовут</span>
-            <input type="text" name="name" autocomplete="name" placeholder="Имя" required></label>
-          <label class="field"><span>Телефон</span>
-            <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 ___ ___-__-__" required></label>
-          <label class="field"><span>Что нужно убрать</span>
-            <select name="service">
-              <option>Квартира</option>
-              <option>Офис</option>
-              <option>После ремонта</option>
-              <option>Мебель и ковры</option>
-              <option>Окна</option>
-            </select></label>
-          <label class="field"><span>Площадь, м² (если знаете)</span>
-            <input type="text" name="area" inputmode="numeric" placeholder="Например, 55"></label>
-          <button class="btn btn--accent btn--lg btn--block" type="submit" data-animate="button">Получить расчёт</button>
-          <p class="form__legal">Нажимая кнопку, вы соглашаетесь на обработку данных. Спам не шлём.</p>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer" id="footer">
-    <div class="wrap footer__grid">
-      <div>
-        <a class="logo logo--footer" href="#hero"><span class="logo__mark" aria-hidden="true"></span>СвежоКлин</a>
-        <p class="footer__about">Клининг в Екатеринбурге: квартиры, офисы, после ремонта. Это демо-версия сайта.</p>
-      </div>
-      <div class="footer__col">
-        <h4>Контакты</h4>
-        <a href="tel:+79000000000">+7 900 000-00-00</a>
-        <a href="mailto:hello@svezhoklin-demo.ru">hello@svezhoklin-demo.ru</a>
-        <span>Екатеринбург и ближайшие районы</span>
-        <span>Ежедневно, 8:00–21:00</span>
-      </div>
-      <div class="footer__col">
-        <h4>Разделы</h4>
-        <a href="#services">Услуги</a>
-        <a href="#process">Как работаем</a>
-        <a href="#pricing">Цены</a>
-        <a href="#reviews">Отзывы</a>
-      </div>
-    </div>
-    <div class="wrap footer__bottom"><span>© 2026 СвежоКлин · демо</span><span>Демо-версия сайта. «СвежоКлин» — вымышленный бренд, цены и отзывы — примеры.</span></div>
-  </footer>
-
-  <script src="animations.js"></script>
+  <dialog class="viewer" id="photo-viewer" aria-label="Просмотр фотографии">
+    <button class="close" type="button" aria-label="Закрыть фотографию" data-photo-close autofocus>×</button>
+    <figure>
+      <img alt="">
+      <figcaption data-photo-caption></figcaption>
+    </figure>
+  </dialog>
 </body>
 </html>

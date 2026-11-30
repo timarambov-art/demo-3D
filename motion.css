@@ -1,0 +1,130 @@
+:root {
+  --ease-appear: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+.hero h1 span { display: block; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero__media img {
+    animation: settle-cover 560ms var(--ease-appear) both;
+  }
+
+  .hero .location { animation: settle-copy 320ms var(--ease-appear) both; }
+  .hero h1 span { animation: reveal-title-line 420ms var(--ease-appear) 65ms both; }
+  .hero h1 span:nth-child(2) { animation-delay: 130ms; }
+  .hero h1 span:nth-child(3) { animation-delay: 195ms; }
+
+  .hero .lede { animation: settle-copy 360ms var(--ease-appear) 250ms both; }
+
+  .copy-in-view { animation: reveal-section-copy 230ms var(--ease-appear); }
+  .booking__status:not(:empty) { animation: reveal-request-status 160ms var(--ease-appear); }
+
+  .action, .close {
+    transition: transform 100ms var(--ease-appear);
+  }
+
+  .action:active, .close:active {
+    transform: scale(.97);
+    transition-duration: 140ms;
+  }
+
+  @supports (view-timeline-name: --photo-in-view) and (animation-range: entry 0% entry 65%) {
+    .gallery .photo, .summer__cover {
+      view-timeline-name: --photo-in-view;
+      view-timeline-axis: block;
+    }
+
+    .gallery .photo img, .summer__cover img {
+      animation: settle-photo auto linear both;
+      animation-timeline: --photo-in-view;
+      animation-range: entry 0% entry 65%;
+    }
+  }
+}
+
+@supports (transition-behavior: allow-discrete) and (overlay: auto) {
+  .booking { --dialog-entry: translateY(18px); }
+  .viewer { --dialog-entry: scale(.97); }
+
+  :is(.booking, .viewer) {
+    --dialog-motion: 215ms;
+    opacity: 0;
+    transform: var(--dialog-entry);
+    transition:
+      opacity var(--dialog-motion) var(--ease-appear),
+      transform var(--dialog-motion) var(--ease-sheet),
+      display var(--dialog-motion) allow-discrete,
+      overlay var(--dialog-motion) allow-discrete;
+  }
+
+  :is(.booking, .viewer)[open] {
+    opacity: 1;
+    transform: none;
+  }
+
+  :is(.booking, .viewer)::backdrop {
+    opacity: 0;
+    transition:
+      opacity var(--dialog-motion) var(--ease-appear),
+      display var(--dialog-motion) allow-discrete,
+      overlay var(--dialog-motion) allow-discrete;
+  }
+
+  :is(.booking, .viewer)[open]::backdrop {
+    opacity: 1;
+  }
+
+  :is(.booking, .viewer):not([open]),
+  :is(.booking, .viewer):not([open])::backdrop {
+    pointer-events: none;
+  }
+
+  @starting-style {
+    :is(.booking, .viewer)[open] {
+      opacity: 0;
+      transform: var(--dialog-entry);
+    }
+
+    :is(.booking, .viewer)[open]::backdrop {
+      opacity: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :is(.booking, .viewer) {
+      --dialog-entry: none;
+      --dialog-motion: 100ms;
+    }
+  }
+}
+
+@keyframes settle-cover {
+  from { opacity: .84; transform: scale(1.025); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes settle-copy {
+  from { opacity: .78; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes reveal-title-line {
+  from { opacity: .45; transform: translateY(9px); clip-path: inset(16% -0.1em 38%); }
+  to { opacity: 1; transform: none; clip-path: inset(-0.2em); }
+}
+
+@keyframes reveal-section-copy {
+  from { opacity: .82; transform: translateY(5px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes reveal-request-status {
+  from { opacity: .72; }
+  to { opacity: 1; }
+}
+
+@keyframes settle-photo {
+  from { opacity: .82; transform: scale(1.035); }
+  to { opacity: 1; transform: none; }
+}
